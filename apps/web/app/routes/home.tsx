@@ -13,7 +13,7 @@ export function meta() {
 
 export default function Home() {
   return (
-    <main className="mx-auto flex min-h-screen max-w-5xl items-center px-6 py-16">
+    <main className="mx-auto flex min-h-screen max-w-5xl items-center px-6 py-16 pt-24 lg:pt-16">
       <Card className="w-full">
         <CardHeader>
           <p className="text-sm font-medium text-muted-foreground">MediaTS</p>
@@ -24,7 +24,14 @@ export default function Home() {
             Specifications, decisions, and verified change plans give people and
             agents a shared source of truth.
           </p>
-          <Button render={<Link to="/workflow" />}>Explore the workflow</Button>
+          <div className="flex flex-wrap gap-3">
+            <Button render={<Link to="/monorepo" />}>
+              Explore the monorepo
+            </Button>
+            <Button className="bg-slate-800" render={<Link to="/workflow" />}>
+              Explore the workflow
+            </Button>
+          </div>
         </CardContent>
       </Card>
     </main>
