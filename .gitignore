@@ -1,0 +1,10 @@
+node_modules/
+.turbo/
+build/
+dist/
+coverage/
+.react-router/
+.env
+.env.*
+!.env.example
+*.log

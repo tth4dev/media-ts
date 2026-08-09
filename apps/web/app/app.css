@@ -1,0 +1,26 @@
+@import 'tailwindcss';
+@source "../../../packages/ui/src";
+
+@theme {
+  --font-sans: ui-sans-serif, system-ui, sans-serif;
+  --color-background: oklch(0.985 0.003 247);
+  --color-foreground: oklch(0.2 0.02 260);
+  --color-card: oklch(1 0 0);
+  --color-card-foreground: oklch(0.2 0.02 260);
+  --color-primary: oklch(0.45 0.17 259);
+  --color-primary-foreground: oklch(0.98 0.01 259);
+  --color-muted-foreground: oklch(0.48 0.02 260);
+}
+
+html,
+body {
+  @apply bg-background text-foreground;
+}
+
+body {
+  position: relative;
+}
+
+#root {
+  isolation: isolate;
+}
